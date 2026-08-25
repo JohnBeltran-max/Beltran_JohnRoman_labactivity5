@@ -1,0 +1,23 @@
+case 1: Adding Enrollments
+Added enrollment: 'John Roman' to Numerical Methods
+Added enrollment: 'John Roman' to Software Design Laboratory
+Added enrollment: 'Carl' to APPLIED ARTIFICIAL INTELLIGENCE
+Added enrollment: 'Vincent' to APPLIED ARTIFICIAL INTELLIGENCE
+
+case 2: Displaying All Active Enrollments
+--- CPE106L-4 Lab 5 Enrollments ---
+[Active] John Roman: Enrolled in Numerical Methods
+[Active] John Roman: Enrolled in Software Design Laboratory
+[Active] Carl: Enrolled in APPLIED ARTIFICIAL INTELLIGENCE
+[Active] Vincent: Enrolled in APPLIED ARTIFICIAL INTELLIGENCE
+-----------------------------------
+
+case 3: Dropping a Course and Updating Status
+Enrollment for 'Software Design Laboratory' marked as dropped.
+
+--- CPE106L-4 Lab 5 Enrollments ---
+[Active] John Roman: Enrolled in Numerical Methods
+[Dropped] John Roman: Enrolled in Software Design Laboratory
+[Active] Carl: Enrolled in APPLIED ARTIFICIAL INTELLIGENCE
+[Active] Vincent: Enrolled in APPLIED ARTIFICIAL INTELLIGENCE
+-----------------------------------
